@@ -1,4 +1,4 @@
-# Label AI Influencer Brief Generator
+# Rana Mahmod Influencer Brief Generator
 
 Generate a complete, professional influencer campaign brief in seconds — covering every section a micro-influencer needs to deliver great content for your brand.
 
@@ -77,7 +77,7 @@ Example:
 
 ```json
 {
-  "brand_name": "The Label AI Studios",
+  "brand_name": "Rana Mahmod",
   "product": "AI Social Media Automation Package",
   "campaign_goal": "Brand awareness and trial sign-ups among Filipino entrepreneurs",
   "target_audience": "Filipino micro-influencers in business, tech, and lifestyle niches",
@@ -104,7 +104,7 @@ The brief will be printed section by section, saved to `output/brief.md`, and lo
 
 ### Campaign Overview
 
-The Label AI Studios is launching a one-month influencer campaign to drive brand awareness and free trial sign-ups for its AI Social Media Automation Package. We are partnering with Filipino micro-influencers (5K–50K followers) in the business, tech, and lifestyle niches who speak authentically to entrepreneurs. The campaign runs July 1–31, 2026 on Instagram and TikTok.
+Rana Mahmod is launching a one-month influencer campaign to drive brand awareness and free trial sign-ups for its AI Social Media Automation Package. We are partnering with Filipino micro-influencers (5K–50K followers) in the business, tech, and lifestyle niches who speak authentically to entrepreneurs. The campaign runs July 1–31, 2026 on Instagram and TikTok.
 
 ### Target Audience Profile
 
@@ -117,7 +117,7 @@ The Label AI Studios is launching a one-month influencer campaign to drive brand
 ### Key Messages
 
 1. You don't need to spend hours on social media — 30 minutes a week is enough with the right AI tools.
-2. The Label AI Studios helps Filipino entrepreneurs build a powerful online presence without burnout.
+2. Rana Mahmod helps Filipino entrepreneurs build a powerful online presence without burnout.
 3. Start your free trial and see results in your first week.
 
 ### Dos and Don'ts
@@ -125,7 +125,7 @@ The Label AI Studios is launching a one-month influencer campaign to drive brand
 **Do:**
 - Share your genuine experience or opinion about AI tools
 - Use your own face and voice for authenticity
-- Include the branded hashtag #LabelAIStudios in all posts
+- Include the branded hashtag #RanaMahmod in all posts
 - Show the product interface or results if possible
 
 **Don't:**
@@ -138,18 +138,18 @@ The Label AI Studios is launching a one-month influencer campaign to drive brand
 
 **Instagram:**
 
-> "I used to spend my entire Sunday planning content. Now it takes me 30 minutes — and honestly the results are better. I've been using @LabelAIStudios for three weeks and it just gets my voice. If you're an entrepreneur drowning in social media tasks, this is the tool I wish I had from day one. Link in bio to try it free. #LabelAIStudios #AIForBusiness #FilipinaEntrepreneur"
+> "I used to spend my entire Sunday planning content. Now it takes me 30 minutes — and honestly the results are better. I've been using @ranamahmod for three weeks and it just gets my voice. If you're an entrepreneur drowning in social media tasks, this is the tool I wish I had from day one. Link in bio to try it free. #RanaMahmod #AIForBusiness #FilipinaEntrepreneur"
 
 **TikTok:**
 
-> "POV: You just automated your entire week of social media content in 30 minutes. That's what The Label AI Studios did for me — and yes, it actually sounds like me. Comment 'AI' if you want to know how."
+> "POV: You just automated your entire week of social media content in 30 minutes. That's what Rana Mahmod did for me — and yes, it actually sounds like me. Comment 'AI' if you want to know how."
 
 ### Deliverables Checklist
 
 - [ ] 1 Instagram Feed Post (Static or Carousel)
 - [ ] 1 Instagram Story (with swipe-up or link sticker)
 - [ ] 1 TikTok video (30–60 seconds)
-- [ ] All posts include #LabelAIStudios
+- [ ] All posts include #RanaMahmod
 - [ ] Caption drafts submitted for approval 3 days before posting
 - [ ] Insights screenshot submitted within 7 days of posting
 
